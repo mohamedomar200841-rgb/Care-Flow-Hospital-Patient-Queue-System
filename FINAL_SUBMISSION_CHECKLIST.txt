@@ -1,0 +1,25 @@
+CAREFlOW — FINAL SUBMISSION CHECKLIST
+
+INCLUDED IN THIS PACKAGE
+[✓] Qt/C++ source files
+[✓] Project report PDF
+[✓] Project presentation PPTX
+[✓] README with team details and Qt opening instructions
+[✓] Standalone data-structure test source and recorded result (4/4 groups passed)
+[✓] Screenshot folder and capture instructions
+[✓] GitHub URL text file (awaiting actual public repository URL)
+
+REMAINING BEFORE FINAL SUBMISSION
+[ ] Verify team spelling and university IDs against official roster.
+[ ] Open CMakeLists.txt in Qt Creator using a Desktop Qt Widgets kit.
+[ ] Build and run the actual Qt GUI on Windows.
+[ ] Execute GUI test cases and capture genuine screenshots in 04_Screenshots.
+[ ] Verify Patients.txt persistence after closing and reopening the application.
+[ ] Create a PUBLIC GitHub repository and upload source code, report, and project presentation.
+[ ] Replace placeholder in 05_GitHub_Link.txt with the real repository URL.
+[ ] Add the separate lecture presentation only if it has not already been submitted.
+[ ] Copy this folder to a second laptop/USB as backup.
+[ ] Re-create final ZIP after adding screenshots and GitHub URL.
+
+IMPORTANT
+Standalone data-structure tests do not prove that the Qt GUI builds or runs. Do not claim GUI verification until it has been completed in Qt Creator.
